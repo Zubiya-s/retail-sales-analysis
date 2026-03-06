@@ -1,0 +1,7 @@
+Retail Sales Analysis - Business Insights
+=============================================
+
+1. The highest revenue-generating region is East with sales of 66,632,704.75.
+2. The most profitable category is Electronics with total profit of 36,104,054.02.
+3. The top-selling product is Monitor with total sales of 40,854,995.06.
+4. Orders with discounts of 15% or more have a profit margin of 22.29% compared to the overall margin of 22.14%, indicating the impact of discounting on profitability.
