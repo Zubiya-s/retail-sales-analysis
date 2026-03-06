@@ -1,0 +1,21 @@
+Product_Category,Product_Name,Total_Sales,Total_Profit,Quantity_Sold
+Electronics,Monitor,40854995.06,7450583.42,1356
+Electronics,Laptop,38753474.2,7245226.67,1301
+Electronics,Keyboard,38207823.93,7411875.24,1250
+Electronics,Mouse,37883564.65,7241804.84,1300
+Electronics,Headphones,36051552.63,6754563.85,1231
+Furniture,Lamp,10449201.67,2968156.82,1055
+Furniture,Office Chair,9703160.65,2852718.2399999998,1020
+Furniture,Cabinet,9501417.86,2815288.19,993
+Furniture,Desk,9214395.31,2550575.46,974
+Furniture,Bookshelf,8443882.86,2504792.75,878
+Home Decor,Rug,2367007.41,918969.83,685
+Home Decor,Cushion,2366753.89,910945.14,652
+Home Decor,Curtains,2361395.41,893432.72,687
+Home Decor,Wall Art,2292900.24,868555.87,689
+Home Decor,Vase,2258072.74,869043.93,658
+Office Supplies,Marker Box,1424876.57,596349.9,1197
+Office Supplies,Notebook,1356431.95,576874.35,1131
+Office Supplies,Pen Set,1172900.51,495838.47000000003,1034
+Office Supplies,Stapler,1122033.39,471910.37,975
+Office Supplies,Printer Paper,1079197.58,460890.82,946
